@@ -24,6 +24,8 @@ const staticRoutes: [path: string, priority: number][] = [
   ['/risk-management', 0.5],
   ['/safety-plan', 0.5],
   ['/complaints', 0.4],
+  ['/privacy-policy', 0.3],
+  ['/tos', 0.3],
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -31,6 +31,8 @@ export default function Footer() {
               <li><Link href="/valves">Valves</Link></li>
               <li><Link href="/other-valves">Other Valves</Link></li>
               <li><Link href="/other-products">Other Products</Link></li>
+              <li><Link href="/privacy-policy">Privacy Policy</Link></li>
+              <li><Link href="/tos">Terms of Service</Link></li>
             </ul>
           </div>
 
